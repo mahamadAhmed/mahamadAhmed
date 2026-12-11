@@ -13,7 +13,7 @@ M.Sc. AI Engineering @ University of Passau | B.Sc. Computer Science & AI — Ca
 
 I build database-backed web platforms from scratch and practical AI systems. My daily stack centers on **TypeScript, React, Node.js, Laravel, Python, and PostgreSQL** — taking products from schema design and REST APIs through automated testing, CI/CD, and production deployment.
 
-- **Currently:** Pursuing my M.Sc. in Artificial Intelligence Engineering in Bavaria, Germany.
+- **Currently:** Pursuing my M.Sc. in Artificial Intelligence Engineering in Passau, Germany.
 - **Background:** Built production full-stack systems for legal & financial workflows (`Al-Mushaya`, `Jabra Waqf`, `Meezan`) and applied ML data pipelines.
 - **Competitive Programming:** **23rd Place** at the **2024 ICPC ECPC** Programming Contest.
 - **Outside Coding:** Chess, problem solving, and exploring clean software architecture.
