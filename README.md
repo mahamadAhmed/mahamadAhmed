@@ -15,7 +15,6 @@ I build database-backed web platforms from scratch and practical AI systems. My 
 
 - **Currently:** Pursuing my M.Sc. in Artificial Intelligence Engineering in Passau, Germany.
 - **Background:** Built production full-stack systems for legal & financial workflows (`Al-Mushaya`, `Jabra Waqf`, `Meezan`) and applied ML data pipelines.
-- **Competitive Programming:** **23rd Place** at the **2024 ICPC ECPC** Programming Contest.
 - **Outside Coding:** Chess, problem solving, and exploring clean software architecture.
 
 ---
